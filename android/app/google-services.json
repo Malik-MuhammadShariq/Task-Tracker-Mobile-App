@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1042421745275",
+    "project_id": "internee-task-tracker-009",
+    "storage_bucket": "internee-task-tracker-009.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042421745275:android:e37d18920cb9f8145ec4de",
+        "android_client_info": {
+          "package_name": "com.example.task_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD6up1dIBb_rmjofUCP3GzSPhyOBBxz9k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
